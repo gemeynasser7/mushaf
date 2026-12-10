@@ -1,7 +1,7 @@
 /* Mushaf service worker: the app shell opens with no connection.
    Recitation audio is cross-origin and always goes to the network, same as in the app. */
-const CACHE = 'mushaf-shell-v1.6';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png'];
+const CACHE = 'mushaf-shell-v1.7';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
